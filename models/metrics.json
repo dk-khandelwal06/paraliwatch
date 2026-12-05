@@ -2,7 +2,7 @@
   "model_name": "Ridge Regression",
   "model_version": "v1.2.0-VIIRS",
   "alpha": 1.5,
-  "trained_date": "2026-12-04 03:32:14 UTC",
+  "trained_date": "2026-12-05 11:07:29 UTC",
   "test_season": 2025,
   "test_sample_count": 61,
   "metrics": {
