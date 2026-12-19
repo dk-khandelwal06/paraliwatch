@@ -2,32 +2,32 @@
   "model_name": "Ridge Regression",
   "model_version": "v1.2.0-VIIRS",
   "alpha": 1.5,
-  "trained_date": "2026-12-18 08:43:14 UTC",
+  "trained_date": "2026-12-19 08:29:58 UTC",
   "test_season": 2025,
   "test_sample_count": 61,
   "metrics": {
-    "model_mae": 285.62,
-    "model_rmse": 454.48,
-    "model_r2": 0.55,
+    "model_mae": 266.02,
+    "model_rmse": 426.42,
+    "model_r2": 0.604,
     "persistence_mae": 160.54,
     "persistence_rmse": 253.05,
     "rolling7d_mae": 264.59,
     "rolling7d_rmse": 358.03,
-    "skill_vs_persistence": -0.779,
-    "skill_percentage": -77.9
+    "skill_vs_persistence": -0.657,
+    "skill_percentage": -65.7
   },
   "feature_coefficients": {
-    "fire_count_today": 0.7701,
-    "temp_mean": -0.3958,
-    "lag_1": 0.3693,
-    "lag_2": 0.3582,
-    "day_of_season": -0.2592,
-    "temp_max": 0.1462,
-    "rolling_mean_7d": -0.0828,
-    "lag_3": 0.0638,
-    "precip_sum": -0.062,
-    "wind_speed_max": -0.0575,
-    "precip_lag1": 0.0048
+    "fire_count_today": 0.7479,
+    "lag_1": 0.3801,
+    "lag_2": 0.356,
+    "day_of_season": -0.3497,
+    "temp_max": -0.2922,
+    "wind_speed_max": -0.0917,
+    "precip_sum": -0.0793,
+    "lag_3": 0.0746,
+    "rolling_mean_7d": -0.0717,
+    "temp_mean": -0.0501,
+    "precip_lag1": -0.0204
   },
-  "evaluation_summary": "Evaluated on complete 2025 season. Ridge MAE: 285.62 fires vs Persistence MAE: 160.54 fires. Skill relative to persistence: -77.9%."
+  "evaluation_summary": "Evaluated on complete 2025 season. Ridge MAE: 266.02 fires vs Persistence MAE: 160.54 fires. Skill relative to persistence: -65.7%."
 }
