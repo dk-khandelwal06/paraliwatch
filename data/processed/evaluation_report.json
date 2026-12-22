@@ -1,5 +1,5 @@
 {
-  "report_generated_at": "2026-12-21 09:35:26 UTC",
+  "report_generated_at": "2026-12-22 09:29:49 UTC",
   "model_architecture": {
     "algorithm": "Ridge Regression (L2 Regularization)",
     "regularization_strength_alpha": 1.5,
@@ -7,41 +7,41 @@
     "validation_method": "Temporal season-based holdout (Seasons <= 2024 train, Season 2025 test)",
     "features_used": [
       "fire_count_today",
-      "temp_mean",
       "lag_1",
       "lag_2",
       "day_of_season",
       "temp_max",
-      "rolling_mean_7d",
-      "lag_3",
-      "precip_sum",
       "wind_speed_max",
+      "precip_sum",
+      "lag_3",
+      "rolling_mean_7d",
+      "temp_mean",
       "precip_lag1"
     ]
   },
   "test_season_evaluation": {
-    "model_mae": 285.62,
-    "model_rmse": 454.48,
-    "model_r2": 0.55,
+    "model_mae": 266.02,
+    "model_rmse": 426.42,
+    "model_r2": 0.604,
     "persistence_mae": 160.54,
     "persistence_rmse": 253.05,
     "rolling7d_mae": 264.59,
     "rolling7d_rmse": 358.03,
-    "skill_vs_persistence": -0.779,
-    "skill_percentage": -77.9
+    "skill_vs_persistence": -0.657,
+    "skill_percentage": -65.7
   },
   "feature_coefficients": {
-    "fire_count_today": 0.7701,
-    "temp_mean": -0.3958,
-    "lag_1": 0.3693,
-    "lag_2": 0.3582,
-    "day_of_season": -0.2592,
-    "temp_max": 0.1462,
-    "rolling_mean_7d": -0.0828,
-    "lag_3": 0.0638,
-    "precip_sum": -0.062,
-    "wind_speed_max": -0.0575,
-    "precip_lag1": 0.0048
+    "fire_count_today": 0.7479,
+    "lag_1": 0.3801,
+    "lag_2": 0.356,
+    "day_of_season": -0.3497,
+    "temp_max": -0.2922,
+    "wind_speed_max": -0.0917,
+    "precip_sum": -0.0793,
+    "lag_3": 0.0746,
+    "rolling_mean_7d": -0.0717,
+    "temp_mean": -0.0501,
+    "precip_lag1": -0.0204
   },
   "prospective_scorecard": {
     "total_predictions": 2,
