@@ -2,7 +2,7 @@
   "project": "ParaliWatch",
   "project_number": "007",
   "tagline": "A Self-Updating Satellite Fire Tracker for Punjab's Paddy-Residue Burning Season",
-  "pipeline_run_time": "2026-12-31 09:49:04 UTC",
+  "pipeline_run_time": "2027-01-01 10:09:11 UTC",
   "latest_observation_date": "2026-11-01",
   "satellite_sensor": "VIIRS_SNPP_NRT",
   "system_status": "OPERATIONAL",
